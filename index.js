@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('path');
 
 const app = express();
 const port = process.env.PORT || 5000;
@@ -23,7 +24,8 @@ app.get('/api/info', (req, res) => {
         timestamp: new Date().toISOString()
     });
 });
-app.use(express.static('public'));
+//app.use(express.static('public'));
+app.use(express.static(path.join(__dirname, 'public')));
 
 // 404 處理
 app.use((req, res) => {

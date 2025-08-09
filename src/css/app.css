@@ -1,0 +1,20 @@
+/* src/css/app.css  —— 輸入檔（會被編譯） */
+
+/* 載入 Tailwind */
+@import "tailwindcss";
+
+/* 啟用 daisyUI（Tailwind v4 寫法） */
+@plugin "daisyui";
+
+/* 可選：定義一個自訂主題（mydark） */
+@theme {
+  --color-primary: #1E40AF;
+  --color-secondary: #64748B;
+  --color-accent: #22D3EE;
+  --color-neutral: #1E293B;
+  --color-base-100: #0F172A;
+  --color-info: #3B82F6;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+}
