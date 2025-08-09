@@ -10,6 +10,7 @@ app.get('/', (req, res) => {
     `);
 });
 
+
 app.get('/about', (req, res) => {
     res.send('<h1>關於我們</h1><p>這裡是使用Express和CommonJS的範例</p>');
 });
@@ -22,6 +23,7 @@ app.get('/api/info', (req, res) => {
         timestamp: new Date().toISOString()
     });
 });
+app.use(express.static('public'));
 
 // 404 處理
 app.use((req, res) => {
